@@ -1,177 +1,124 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Répertoire des pièces jouées par la Compagnie des Collines et lieux de représentation.">
-  <title>Notre répertoire – Compagnie des Collines</title>
+  <title>Répertoire de la Compagnie des Collines</title>
   <style>
-    :root {
-      color-scheme: light;
-      --ink: #292d2b;
-      --muted: #626b65;
-      --accent: #456b55;
-      --paper: #fbfaf6;
-      --line: #e4e6df;
-    }
-    * { box-sizing: border-box; }
+    :root { color-scheme: light; }
     body {
-      margin: 0;
-      padding: 2.5rem 1rem;
-      background: var(--paper);
-      color: var(--ink);
-      font: 1rem/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
-    }
-    main {
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 2rem clamp(1.25rem, 5vw, 3rem);
+      max-width: 900px;
+      margin: 2.5rem auto;
+      padding: 0 1.25rem;
+      font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: #252525;
       background: #fff;
-      border: 1px solid var(--line);
-      border-radius: 14px;
     }
-    header { text-align: center; margin-bottom: 2rem; }
-    h1 {
-      margin: 0 0 .4rem;
-      color: var(--accent);
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(1.8rem, 5vw, 2.5rem);
-      line-height: 1.2;
-    }
-    .subtitle { margin: 0; color: var(--muted); }
-    .intro { margin: 1.5rem 0 2rem; }
+    b {font-weight: 600}
+    h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); line-height: 1.2; margin-bottom: 2rem; }
     h2 {
-      margin: 2.2rem 0 .6rem;
+      margin: 2rem 0 1rem;
       padding-bottom: .35rem;
-      border-bottom: 1px solid var(--line);
-      color: var(--accent);
-      font-size: 1.2rem;
+      border-bottom: 2px solid #777;
+      font-size: 1.1rem;
+      font-weight: 650;
     }
-    h3 {
-      margin: 1.5rem 0 .5rem;
-      color: var(--ink);
-      font-size: 1.03rem;
+    ul { list-style: none; padding: 0; margin: 0; }
+    li { padding: .35rem 0; border-bottom: 1px solid #eee; }
+    time { display: inline-block; min-width: 5.5rem; font-variant-numeric: tabular-nums; }
+    li {
+        display: flex;
+        align-items: flex-start;
     }
-    ul { margin: 0; padding-left: 1.25rem; }
-    li { padding: .2rem 0; }
-    .year {
-      display: inline-block;
-      min-width: 3.2rem;
-      color: var(--muted);
-      font-variant-numeric: tabular-nums;
-      font-weight: 600;
+    time {
+        flex: 0 0 5.5rem;
     }
-    .venues { columns: 2; column-gap: 2rem; }
-    .venues li { break-inside: avoid; }
-    footer {
-      margin-top: 2.5rem;
-      padding-top: 1rem;
-      border-top: 1px solid var(--line);
-      color: var(--muted);
-      text-align: center;
-      font-size: .9rem;
-    }
+    .pieces {
+        flex: 1;
+    }    
     @media (max-width: 520px) {
-      body { padding: 1rem .5rem; }
-      main { padding: 1.4rem 1.1rem; border-radius: 10px; }
-      .venues { columns: 1; }
+      body { margin: 1.25rem auto; }
+      time { min-width: 5rem; }
+    }
+    @media print {
+      body { max-width: none; margin: 1cm; }
+      h2 { break-after: avoid; }
+      li { break-inside: avoid; }
     }
   </style>
 </head>
 <body>
   <main>
-    <header>
-      <h1>Notre répertoire</h1>
-      <p class="subtitle">Les pièces jouées par la Compagnie des Collines</p>
-    </header>
+    <h1>Répertoire de la Compagnie des Collines</h1>
 
+    <section aria-labelledby="patrick">
+      <h2 id="patrick">Avec la présidence et la mise en scène de Patrick Willocq</h2>
+      <ul>
+        <li><time datetime="1984-11">1984/11</time> <b>La Perruche et le Poulet</b>&nbsp; de Robert Thomas</li>
+        <li><time datetime="1985-03">1985/03</time> <b>Oscar</b>&nbsp; de Claude Magnier</li>
+        <li><time datetime="1985-11">1985/11</time> <b>Freddy</b>&nbsp; de Robert Thomas</li>
+        <li><time datetime="1986-03">1986/03</time> <b>Les Enfants d’Édouard</b>&nbsp; de Marc-Gilbert Sauvajon</li>
+        <li><time datetime="1986-11">1986/11</time> <b>Bienheureuse Anaïs</b>&nbsp; de Marc-Gilbert Sauvajon</li>
+        <li><time datetime="1987-11">1987/11</time> <b>Un Ami Imprévu</b>&nbsp; d’Agatha Christie, adaptation de Robert Thomas</li>
+        <li><time datetime="1988-08">1988/08</time> <b>L’Impromptu de Versailles</b>&nbsp; de Molière</li>
+        <li><time datetime="1988-11">1988/11</time> <b>À vos Souhaits</b>&nbsp; de Pierre Chesnot</li>
+        <li><time datetime="1989-11">1989/11</time> <b>Témoin à Charge</b>&nbsp; d’Agatha Christie</li>
+        <li><time datetime="1990-11">1990/11</time> <b>J’y suis, j’y reste</b>&nbsp; de Raymond Vincy et Jean Valmy</li>
+        <li><time datetime="1991-08">1991/08</time> <b>La Nuit Blanche de M. de Musset</b>&nbsp; de Claude Marais et Carlos d'Aguila</li>
+        <li><time datetime="1991-11">1991/11</time> <b>Bienvenue Mister John</b>&nbsp; de Michel Fasbender</li>
+        <li><time datetime="1992-11">1992/11</time> <b>Amadeus</b>&nbsp; de Peter Shaffer</li>
+        <li><time datetime="1993-08">1993/08</time> <b>L’Affaire du Courrier de Lyon</b>&nbsp; d'Alain Decaux et Robert Hossein</li>
+        <li><time datetime="1994-10">1994/10</time> <b>L’Alouette</b>&nbsp; de Jean Anouilh</li>
+        <li><time datetime="1995-03">1995/03</time> <b>Marius</b>&nbsp; de Marcel Pagnol</li>
+        <li><time datetime="1995-08">1995/08</time> <b>Antigone</b>&nbsp; de Jean Anouilh</li>
+        <li><time datetime="1996-03">1996/03</time> <b>Fanny</b>&nbsp; de Marcel Pagnol</li>
+        <li><time datetime="1996-08">1996/08</time> <b>L’Idiot</b>&nbsp; de Fiodor Dostoïevski, adaptation d’André Barsacq</li>
+      </ul>
+    </section>
 
-    <h2>Les spectacles</h2>
-    <p>Pièces policières, grands classiques et comédies de boulevard, le répertoire de la Compagnie des Collines est très varié&nbsp;:</p>
+    <section aria-labelledby="jean-pierre">
+      <h2 id="jean-pierre">Avec la présidence et la mise en scène de Jean-Pierre Cossement</h2>
+      <ul>
+        <li><time datetime="1996-11">1996/11</time> <b>César</b>&nbsp; de Marcel Pagnol</li>
+        <li><time datetime="1997-11">1997/11</time> <b>De Doux Dingues</b>&nbsp; de Michel André</li>
+        <li><time datetime="1998-11">1998/11</time> <b>Je veux voir Mioussov</b>&nbsp; de Valentin Kataïev, adapt. de Marc-Gilbert Sauvajon</li>
+        <li><time datetime="1999-11">1999/11</time> <b>Oui, Patron</b>&nbsp; de Jean Barbier</li>
+        <li><time datetime="2000-11">2000/11</time> <b>Feu Monsieur de Marcy</b>&nbsp; de Max Régnier et Raymond Vincy</li>
+        <li><time datetime="2001-11">2001/11</time> <b>La Brune que voilà</b>&nbsp; de Robert Lamoureux</li>
+        <li><time datetime="2003-11">2003/11</time> <b>Si je peux me permettre</b>&nbsp; de Robert Lamoureux</li>
+        <li><time datetime="2004-11">2004/11</time> <b>Espèces Menacées</b>&nbsp; de Ray Cooney</li>
+        <li><time datetime="2005-11">2005/11</time> <b>Rouge, Jaune et Bleu</b>&nbsp; de Jean-Paul Doeraene</li>
+        <li><time datetime="2006-11">2006/11</time> <b>Impair et Père</b>&nbsp; de Ray Cooney</li>
+        <li><time datetime="2007-11">2007/11</time> <b>Tapage Nocturne</b>&nbsp; de Marc-Gilbert Sauvajon</li>
+        <li><time datetime="2008-11">2008/11</time> <b>Contretemps</b>&nbsp; de Jean-Paul Doeraene</li>
+        <li><time datetime="2009-11">2009/11</time> <b>Tailleur pour Dames</b>&nbsp; de Georges Feydeau</li>
+        <li><time datetime="2010-11">2010/11</time> <b>Les gens sont incroyables</b>&nbsp; de Jean-Paul Doeraene</li>
+        <li><time datetime="2011-11">2011/11</time> <b>Qui a tué la vieille ?</b>&nbsp; de Bernard Granger</li>
+        <li><time datetime="2012-03">2012/03</time> <b>Si ON n’existait pas</b>&nbsp; de Serge Bouris</li>
+        <li><time datetime="2012-11">2012/11</time> <b>La soupière</b>&nbsp; de Robert Lamoureux</li>
+        <li><time datetime="2013-11">2013/11</time> <b>J’y suis, j’y reste</b>&nbsp; de Raymond Vincy et Jean Valmy</li>
+        <li><time datetime="2014-11">2014/11</time> <b>Pension complète</b>&nbsp; de Pierre Chesnot</li>
+        <li><time datetime="2015-11">2015/11</time> <div class="piece"><b>Le théâtre qui rend fou</b>&nbsp; de Jacques Maurin (extraits)<br>&amp; <b>Un réveillon à la montagne</b>&nbsp; de Yvon Taburet</div></li>
+        <li><time datetime="2016-11">2016/11</time> <b>Le vison voyageur</b>&nbsp; de Ray Cooney et John Chapman</li>
+      </ul>
+    </section>
 
-    <h3>Avec la présidence et la mise en scène de Patrick Willocq</h3>
-    <ul>
-      <li><span class="year">1984</span> La Perruche et le Poulet</li>
-      <li><span class="year">1985</span> Oscar</li>
-      <li><span class="year">1985</span> Freddy</li>
-      <li><span class="year">1986</span> Les Enfants d’Édouard</li>
-      <li><span class="year">1986</span> Bienheureuse Anaïs</li>
-      <li><span class="year">1987</span> Un Ami Imprévu</li>
-      <li><span class="year">1988</span> L’Impromptu de Versailles</li>
-      <li><span class="year">1988</span> À vos Souhaits</li>
-      <li><span class="year">1989</span> Témoin à Charge</li>
-      <li><span class="year">1990</span> J’y suis, j’y reste</li>
-      <li><span class="year">1991</span> La Nuit Blanche de M. de Musset</li>
-      <li><span class="year">1991</span> Bienvenue Mister John</li>
-      <li><span class="year">1992</span> Amadeus</li>
-      <li><span class="year">1993</span> L’Affaire du Courrier de Lyon</li>
-      <li><span class="year">1994</span> L’Alouette</li>
-      <li><span class="year">1995</span> Marius</li>
-      <li><span class="year">1995</span> Antigone</li>
-      <li><span class="year">1996</span> Fanny</li>
-      <li><span class="year">1996</span> L’Idiot</li>
-    </ul>
-
-    <h3>Avec la présidence et la mise en scène de Jean-Pierre Cossement</h3>
-    <ul>
-      <li><span class="year">1996</span> César</li>
-      <li><span class="year">1997</span> De Doux Dingues</li>
-      <li><span class="year">1998</span> Je veux voir Mioussov</li>
-      <li><span class="year">1999</span> Oui, Patron</li>
-      <li><span class="year">2000</span> Feu Monsieur de Marcy</li>
-      <li><span class="year">2001</span> La Brune que voilà</li>
-      <li><span class="year">2003</span> Si je peux me permettre</li>
-      <li><span class="year">2004</span> Espèces Menacées</li>
-      <li><span class="year">2005</span> Rouge, Jaune et Bleu</li>
-      <li><span class="year">2006</span> Impair et Père</li>
-      <li><span class="year">2007</span> Tapage Nocturne</li>
-      <li><span class="year">2008</span> Contretemps</li>
-      <li><span class="year">2009</span> Tailleur pour Dames</li>
-      <li><span class="year">2010</span> Les gens sont incroyables</li>
-      <li><span class="year">2011</span> Qui a tué la vieille ?</li>
-      <li><span class="year">2012</span> Si ON n’existait pas</li>
-      <li><span class="year">2012</span> La soupière</li>
-      <li><span class="year">2013</span> J’y suis, j’y reste</li>
-      <li><span class="year">2014</span> Pension complète</li>
-      <li><span class="year">2015</span> Le théâtre qui rend fou (extraits) &amp; Un réveillon à la montagne</li>
-      <li><span class="year">2016</span> Le vison voyageur</li>
-    </ul>
-
-    <h3>Avec la présidence de Jean-Claude Roman (mise en scène plurielle)</h3>
-    <ul>
-      <li><span class="year">2018</span> Le Joyeux de la Couronne</li>
-      <li><span class="year">2019</span> Biquettes, Fusibles et Alambics</li>
-      <li><span class="year">2021</span> Pétard, ça déménage !</li>
-      <li><span class="year">2022</span> Prélude au spectacle du Paradise Show (saynète)</li>
-      <li><span class="year">2022</span> Je veux voir Mioussov</li>
-      <li><span class="year">2023</span> La toile d’araignée</li>
-      <li><span class="year">2024</span> On s’organise</li>
-      <li><span class="year">2024</span> Maison Folle à Louer</li>
-      <li><span class="year">2025</span> Une bonne bonne, ça ne pousse pas sur un arbre, n’est-ce pas ?</li>
-      <li><span class="year">2026</span> Apocalypse Non</li>
-      <li><span class="year">2026</span> Oscar</li>
-    </ul>
-
-    <h2>Lieux de prestations</h2>
-    <p>Dès la première pièce, la Compagnie des Collines a souvent interprété les pièces montées dans plusieurs localités (2, 3, voire 4). Ainsi la Compagnie des Collines a joué à&nbsp;:</p>
-    <ul class="venues">
-      <li>Frasnes-lez-Buissenal (Belle-Eau)</li>
-      <li>Grandmetz</li>
-      <li>Anvaing (château)</li>
-      <li>Barry (L'Estaminet)</li>
-      <li>Leuze (hôtel de ville)</li>
-      <li>Pipaix (Les Glycines)</li>
-      <li>Vezon</li>
-      <li>Vaudignies</li>
-      <li>Péruwelz</li>
-      <li>Tournai (Forum)</li>
-      <li>Waterloo</li>
-      <li>Malonne</li>
-      <li>Flobecq</li>
-      <li>Ellezelles (Chez Nous)</li>
-    </ul>
-
-    <footer>Compagnie des Collines</footer>
+    <section aria-labelledby="jean-claude">
+      <h2 id="jean-claude">Avec la présidence de Jean-Claude Roman (mise en scène plurielle)</h2>
+      <ul>
+        <li><time datetime="2018-11">2018/11</time> <b>Le Joyeux de la Couronne</b>&nbsp; de Nicolas Raevens</li>
+        <li><time datetime="2019-11">2019/11</time> <b>Biquettes, Fusibles et Alambics</b>&nbsp; de Nicolas Raevens</li>
+        <li><time datetime="2021-11">2021/11</time> <b>Pétard, ça déménage !</b>&nbsp; de Claude Schmit</li>
+        <li><time datetime="2022-10">2022/10</time> <b>Prélude au spectacle du Paradise Show</b>&nbsp; (saynète) de Jean-Paul Doeraene</li>
+        <li><time datetime="2022-11">2022/11</time> <b>Je veux voir Mioussov</b>&nbsp; de Valentin Kataïev</b></li>
+        <li><time datetime="2023-11">2023/11</time> <b>La toile d’araignée</b>&nbsp; d’Agatha Christie</li>
+        <li><time datetime="2024-09">2024/09</time> <b>On s'organise</b>&nbsp; de et avec Marc Herman</li>
+        <li><time datetime="2024-11">2024/11</time> <b>Maison Folle à Louer</b>&nbsp; de Anthony Marriott et Alistair Foot, adapt. de Jacques Joël</li>
+        <li><time datetime="2025-11">2025/11</time> <div class="piece"><b>Une bonne bonne, ça ne pousse pas sur un arbre, n’est-ce pas ?</b><br>de Ronald Millar, adaptation de Jacques Joël</div></li>
+        <li><time datetime="2026-04">2026/04</time> <b>Apocalypse Non</b>&nbsp; de et avec Marc Herman</li>
+        <li><time datetime="2026-11">2026/11</time> <b>Oscar</b>&nbsp; de Claude Magnier</li>
+      </ul>
+    </section>
   </main>
 </body>
 </html>
